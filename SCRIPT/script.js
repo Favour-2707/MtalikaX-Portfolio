@@ -71,3 +71,6 @@ themeSwitch.addEventListener("click", () => {
     darkmode = localStorage.getItem('darkmode')
     darkmode !== "active" ? enableDarkmode() : disableDarkmode()
 })
+
+// Automatic copyright year
+document.getElementById("year").textContent = new Date().getFullYear();
